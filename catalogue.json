@@ -1,0 +1,22 @@
+{
+  "page": "appli",
+  "titre": "Convention Mini William",
+  "misAJour": "2026-12-18T22:33:42.844Z",
+  "applis": [
+    {
+      "id": "convention-mini-william",
+      "nom": "Convention Mini William",
+      "version": "V1.0",
+      "date": "18/12/2026",
+      "description": "Convention Mini + le suivi des conventions : les 6 étapes (réservation, saisie Pronote, signatures entreprise, famille, retour au référent, administration) cochées à la main, et la liste des relances.",
+      "nouveautes": "Première version, faite pour William : où en est chaque convention (signatures), compteurs par classe et liste des relances.",
+      "logo": "logo.svg",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini-william/releases/download/v1-0/convention-mini-william-v1-0-windows.exe",
+          "taille": 102029861
+        }
+      }
+    }
+  ]
+}
